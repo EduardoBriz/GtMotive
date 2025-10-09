@@ -1,0 +1,9 @@
+[*.{cs,vb}]
+
+dotnet_diagnostic.SA1516.severity = none
+
+# IDE0160: Convertir en namespace con ámbito de bloque
+dotnet_diagnostic.IDE0160.severity = none
+
+# SA1601: Partial elements should be documented
+dotnet_diagnostic.SA1601.severity = none

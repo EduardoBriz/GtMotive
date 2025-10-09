@@ -1,0 +1,16 @@
+[*.{cs,vb}]
+
+dotnet_diagnostic.SA1600.severity = none
+dotnet_diagnostic.SA1601.severity = error
+
+# Default severity for analyzer diagnostics with category 'Design'
+dotnet_analyzer_diagnostic.category-Design.severity = none
+
+# CA1040: Evitar interfaces vacías
+dotnet_diagnostic.CA1040.severity = none
+
+# SA1649: File name should match first type name
+dotnet_diagnostic.SA1649.severity = none
+
+# CA1034: Los tipos anidados no deben ser visibles
+dotnet_diagnostic.CA1034.severity = none
